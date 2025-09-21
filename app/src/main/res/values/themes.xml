@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+<!--    <style name="Theme.SunnyWeather" parent="android:Theme.Material.Light.NoActionBar" />-->
+<!--    使用Material库-->
+    <style name="Theme.SunnyWeather" parent="Theme.MaterialComponents.Light.DarkActionBar" />
+</resources>
